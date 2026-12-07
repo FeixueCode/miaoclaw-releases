@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "miaoclaw",
-  "publishedAt": "2026-12-04T11:18:52.742Z",
+  "publishedAt": "2026-12-07T04:17:22.053Z",
   "resources": [
     {
       "id": "ocr",
@@ -175,19 +175,19 @@
     }
   ],
   "latest": {
-    "version": "4.4.2-5",
-    "displayVersion": "4.4.2v5",
-    "notes": "# Miaoclaw 4.4.2v5\n\n联网答复的来源面板现在显示检索命中、取得网页内容和正文引用的数量。展开可查看每个来源是搜索摘要、网页正文、文章信息还是其他材料。妙爪改进了新闻正文提取，能识别之前被当作正文的安全检测等待页。主模型在交付时可对照读到的原句核对关键结论。\n\n定时任务可以随正文提交执行回执。正文已经定稿却缺少回执时，妙爪会向执行任务的模型补问一次。旧会话也会区分“回执待确认”和实际的“部分完成”。\n\n从主窗口或独立会话窗口打开迷你窗时，迷你窗会显示该会话的历史，并把消息发往同一会话。展开后返回打开它的窗口。\n\n本次通过完整 Windows 安装包更新，包含 Electron 45.6.1 和文档处理组件更新。安装后重启妙爪，使用原账户即可继续访问对话、记忆和文件。账户数据保存在原资料目录。手机下次打开时会检查界面更新，可以继续使用原有配对。",
+    "version": "4.4.2-6",
+    "displayVersion": "4.4.2v6",
+    "notes": "# Miaoclaw 4.4.2v6\n\n联网回答下方现在只显示“查看 N 个来源”。想核对某条信息时，点开就能看到来源标题和网站，点标题可打开原网页。有摘要的条目可以单独展开。\n\n本次 Windows 更新使用完整安装包，同时更新了 PDF 阅读组件。更新后重启妙爪，即可在新旧对话中使用这个入口。原账户的数据、对话和文件会保留。手机再次打开妙爪时会检查界面更新，原有配对可以继续使用。",
     "minSupported": "2.0.0",
     "full": {
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.2-5/Miaoclaw-Setup-4.4.2-5.exe",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.2-5/Miaoclaw-Setup-4.4.2-5.exe",
-      "sha256": "40540b9611c5926f2eb26f0898beeda179a0db06729fbd8723013efb120a5a12",
-      "sizeBytes": 591618032
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.2-6/Miaoclaw-Setup-4.4.2-6.exe",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.2-6/Miaoclaw-Setup-4.4.2-6.exe",
+      "sha256": "519ae85cd391fd2b7e1470d339ec7313bd8c300d6bbfb0d15245941ade31dce1",
+      "sizeBytes": 591564962
     },
     "android": {
       "shellVersion": "0.5.2",
-      "feVersion": "4.4.2+web.5",
+      "feVersion": "4.4.2+web.6",
       "sha256": "425cecccb4f450b360e6d6ae3a8e40fd6a90f4f7f8d8ee7d26697b1899b3b198",
       "sizeBytes": 6260807,
       "url": "https://app.miao-claw.com/dl/Miaoclaw-android-0.5.2.apk",
@@ -198,8 +198,8 @@
     "schema": "miaoclaw.update-manifest/v1",
     "algorithm": "Ed25519",
     "keyId": "21f6555f00fe464ad19341807d341de9fece2505beff9e8503f350fc2cda1d61",
-    "sequence": 1796383132742,
-    "version": "4.4.2-5",
-    "value": "S8vmZK7FfhT9o+TBwIfAOsWrZtUsztXrhgJqWjmqfX6CoJ/Lvs305t/40HkWVX12B+q/pn0OqGVoV1B8y74cAQ=="
+    "sequence": 1796617042053,
+    "version": "4.4.2-6",
+    "value": "2XkTBergbYq42ljA9HAF7bp/Z8V0Ra0sxmsLvTIAk3RkIOGUXjagkUvgFOrv5Q55Z1SdvGQfauH6HxeM20Q1AQ=="
   }
 }
