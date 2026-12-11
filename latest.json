@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "miaoclaw",
-  "publishedAt": "2026-12-07T04:17:22.053Z",
+  "publishedAt": "2026-12-11T05:35:26.780Z",
   "resources": [
     {
       "id": "ocr",
@@ -117,6 +117,126 @@
       }
     }
   ],
+  "resourceUpdates": [
+    {
+      "minAppVersion": "4.4.2-7",
+      "resources": [
+        {
+          "id": "ocr",
+          "revision": 7,
+          "pipName": "rapidocr",
+          "verifiedVersion": "3.10.1",
+          "name": "本地文字识别",
+          "verifiedAt": "2026-12-11",
+          "verification": {
+            "realInference": true,
+            "contract": "rapidocr-image-v2",
+            "fixture": "generated-text-image",
+            "expectedText": "",
+            "resultShape": "list",
+            "model": "PP-OCRv6 small",
+            "offline": true
+          },
+          "installation": {
+            "constraintFile": "installer/component-locks/ocr-3.10.1.txt",
+            "constraintSha256": "e5f3eecd9169a2c1d01e5d8ad2e1acba758ef26ee7d1059fbb80c2ec6c18158f",
+            "constraintContent": "# Miaoclaw fully hashed RapidOCR 3.10.1 dependency set (Windows x64, Python 3.12).\nantlr4-python3-runtime==4.9.3 --hash=sha256:f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b\ncertifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f\ncharset-normalizer==3.5.1 --hash=sha256:3617ac3cfd8b9888f145ad89dd6e692285834b0201c6074a5eeaad3fd4d668c2\ncolorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6\ncolorlog==6.12.0 --hash=sha256:30d392604e9110045a2c2aeefc27d7a017abbab63f3a8aee594eac0801df784e\nflatbuffers==25.12.19 --hash=sha256:7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4\nidna==3.19 --hash=sha256:815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4\nnumpy==2.5.2 --hash=sha256:28ac63476ec7651484215ee7fa15a1f78b57c14621f01e392afe17b9a1390ce4\nomegaconf==2.3.1 --hash=sha256:3d701d14e9a8828f1edd28bb70b725908b34277cdd72cf7d6a83f94dadc6b6a0\nonnxruntime==1.29.0 --hash=sha256:4acf2b4948b7ede87221ca6332344b8facdc8059d6ac751a7d367d04532b02dd\nopencv-python-headless==5.0.0.93 --hash=sha256:829717b6a95554f273e49e357cee3b3a2a26b6f4842fbc1bed2b45bdd8f87e0e\npackaging==26.3 --hash=sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c\npillow==13.0.0 --hash=sha256:ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b\nprotobuf==7.36.1 --hash=sha256:51139351435d9b43d88a55eaa49fb6f737fbb478fb0cbf2cf694d1a04a9d3363\npyclipper==1.4.0 --hash=sha256:d1e5498d883b706a4ce636247f0d830c6eb34a25b843a1b78e2c969754ca9037\nPyYAML==6.0.3 --hash=sha256:5fcd34e47f6e0b794d17de1b4ff496c00986e1c83f7ab2fb8fcfe9616ff7477b\nrapidocr==3.10.1 --hash=sha256:2ee479ab844a802aaffb22b8dd3ae05b5a5f73094578cfdd533c16bf8431a31d\nrequests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0\nsetuptools==81.0.0 --hash=sha256:fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6\nshapely==2.1.2 --hash=sha256:743044b4cfb34f9a67205cee9279feaf60ba7d02e69febc2afc609047cb49179\nsix==1.17.0 --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274\ntqdm==4.70.0 --hash=sha256:7f585706bfddbdebf89daac705b2dfcc16890130727d3197ca62c732b4310953\nurllib3==2.7.0 --hash=sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897\nwheel==0.48.0 --hash=sha256:3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab\npip==26.3.1 --hash=sha256:5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb\n"
+          },
+          "source": {
+            "registry": "https://pypi.org/project/rapidocr/3.10.1/",
+            "artifactUrl": "https://files.pythonhosted.org/packages/95/6b/9867b4316ef83931a631470c9a79145a4f1206866085363b012b7bf58c75/rapidocr-3.10.1-py3-none-any.whl",
+            "artifactSha256": "2ee479ab844a802aaffb22b8dd3ae05b5a5f73094578cfdd533c16bf8431a31d",
+            "release": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.10.1"
+          }
+        },
+        {
+          "id": "funasr",
+          "revision": 2,
+          "pipName": "funasr",
+          "verifiedVersion": "1.4.29",
+          "name": "离线语音包",
+          "verifiedAt": "2026-11-24",
+          "verification": {
+            "realInference": true,
+            "contract": "sensevoice-whole-file-v2",
+            "fixture": "official-zh-speech-sample",
+            "expectedText": "欢迎大家来体验达摩院推出的语音识别模型。",
+            "resultShape": "sentence_info",
+            "model": "iic/SenseVoiceSmall",
+            "requiredModels": [
+              "sensevoice",
+              "paraformer"
+            ],
+            "modelRevisions": {
+              "model": "7bf452403abd7353a300cd760f7adae7701c92c1",
+              "vad": "f9a8b8274674755d925277e27063869038d41515",
+              "speaker": "a045b2afcaa9c3049c98a9215a2bc274407ab237",
+              "paraformer": "0141367fdc9b6ba58b0442ef34bceb56a6c1789c",
+              "punctuation": "45ab6961ad58a973ce7785401b4e93a0aab907a3"
+            },
+            "fixtureUrl": "https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/asr_example_zh.wav",
+            "fixtureSha256": "a1bd32dc78493c123f9625a66deee562aed2895f53fbc39f2cca3be7e6f4f20f"
+          },
+          "installation": {
+            "constraintFile": "installer/component-locks/funasr-1.4.29.txt",
+            "constraintSha256": "78f76a0ba94e95a3c5e3c763989f72d49ba6a5617935c81afa0a7b0df19b6eda",
+            "constraintContent": "aliyun-python-sdk-core==2.16.1 --hash=sha256:0f25a6e8ec1ea29c76610278cff81cbff85149a6e692bf2398a6f9b77e5e7424\r\naliyun-python-sdk-kms==2.16.5 --hash=sha256:24b6cdc4fd161d2942619479c8d050c63ea9cd22b044fe33b60bbb60153786f0\r\nannotated-doc==0.0.5 --hash=sha256:117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101\r\nantlr4-python3-runtime==4.9.3 --hash=sha256:f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b\r\nanyio==4.14.2 --hash=sha256:9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494\r\naudioread==3.1.0 --hash=sha256:b30d1df6c5d3de5dcef0fb0e256f6ea17bdcf5f979408df0297d8a408e2971b4\r\ncertifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f\r\ncffi==2.1.1 --hash=sha256:f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a\r\ncharset-normalizer==3.5.1 --hash=sha256:3617ac3cfd8b9888f145ad89dd6e692285834b0201c6074a5eeaad3fd4d668c2\r\nclick==8.5.0 --hash=sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360\r\ncolorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6\r\ncrcmod==1.7 --hash=sha256:dc7051a0db5f2bd48665a990d3ec1cc305a466a77358ca4492826f41f283601e\r\ncryptography==50.0.1 --hash=sha256:aed8db4f6d71c51efb89530e12d9464e7bf2923d46c3205dc794a2a93f8c0648\r\ndecorator==5.3.1 --hash=sha256:f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c\r\nfilelock==3.32.4 --hash=sha256:22e58ca3b1ae3b98993b762d7338367ae64fe50252bf78d59da3bfebcdf1cedd\r\nfsspec==2026.7.0 --hash=sha256:b57ddbafedfaef7018c1ecab32aa200a9d7ca26b77965f64e48b70061249d279\r\nfunasr==1.4.29 --hash=sha256:3a9c233218c12fce95fb15717cc881c30a223877f5c6809e33256b1aa57c56e7\r\nh11==0.16.0 --hash=sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86\r\nhf-xet==1.6.0 --hash=sha256:fb4fadde1b2b70bf4c0c14a6dccbe7194b1c28947fefd5bbe3fed9d940676c3b\r\nhttpcore==1.0.9 --hash=sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55\r\nhttpx==0.28.1 --hash=sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad\r\nhuggingface_hub==1.29.0 --hash=sha256:b00f7782afc14db4bc6572763810a635bdfbab8623d957bfb553bd18e03852cd\r\nhydra-core==1.3.6 --hash=sha256:55951f49c7e19c29f4281cce2eeaa6e73ef6c5620093a4efb402a7e4b839fc38\r\nidna==3.19 --hash=sha256:815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4\r\njaconv==0.5.0 --hash=sha256:2914114fe761ca49fc7089e25e6ad4a400c26f262ffce84e13b176916b71610a\r\njamo==0.4.1 --hash=sha256:d4b94fd23324c606ed2fbc4037c603e2c3a7ae9390c05d3473aea1ccb6b1c3fb\r\njieba==0.42.1 --hash=sha256:055ca12f62674fafed09427f176506079bc135638a14e23e25be909131928db2\r\nJinja2==3.1.6 --hash=sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67\r\njmespath==1.1.0 --hash=sha256:a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64\r\njoblib==1.5.3 --hash=sha256:5fc3c5039fc5ca8c0276333a188bbd59d6b7ab37fe6632daa76bc7f9ec18e713\r\nkaldiio==2.18.1 --hash=sha256:397a4cd18977acaae7acabfba6807ee0a6978c620064381a266eac15b3c1a0a0\r\nlazy-loader==0.5 --hash=sha256:ab0ea149e9c554d4ffeeb21105ac60bed7f3b4fd69b1d2360a4add51b170b005\r\nlibrosa==0.11.0 --hash=sha256:0b6415c4fd68bff4c29288abe67c6d80b587e0e1e2cfb0aad23e4559504a7fa1\r\nllvmlite==0.49.0 --hash=sha256:3a9c9e3af4e214acfefa4f73ebe7bc3fb35854a62b654edb3953f5ae33c08ba3\r\nmarkdown-it-py==4.2.0 --hash=sha256:9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a\r\nMarkupSafe==3.0.3 --hash=sha256:26a5784ded40c9e318cfc2bdb30fe164bdb8665ded9cd64d500a34fb42067b1c\r\nmdurl==0.1.2 --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8\r\nmodelscope==1.39.1 --hash=sha256:c1567b9d319b11d815832d13c11f71a6413b19cf6374cef6937c54d830552a97\r\nmodelscope-hub==0.3.0 --hash=sha256:024952bb3a3cdb1a547455653fd676da5078b6b01664aac0b565d299e38fa729\r\nmpmath==1.3.0 --hash=sha256:a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c\r\nmsgpack==1.2.2 --hash=sha256:b68614fba0570349833b7dd999ff0aed4e5cc8d9eb6e3a7d4527be33c65e33d3\r\nnarwhals==2.25.0 --hash=sha256:1f0f403e8c7e4463cde9bfe78b12fdd809e3ae3dda6d9b2f802934fb9c7a6a8f\r\nnetworkx==3.6.1 --hash=sha256:d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762\r\nnumba==0.67.0 --hash=sha256:50e2b72406c18cda5dd7431b0082cb85ea94e06c64c33607248fc8bef92cfb81\r\nnumpy==1.26.4 --hash=sha256:08beddf13648eb95f8d867350f6a018a4be2e5ad54c8d8caed89ebca558b2818\r\nomegaconf==2.3.1 --hash=sha256:3d701d14e9a8828f1edd28bb70b725908b34277cdd72cf7d6a83f94dadc6b6a0\r\noss2==2.19.1 --hash=sha256:a8ab9ee7eb99e88a7e1382edc6ea641d219d585a7e074e3776e9dec9473e59c1\r\npackaging==26.3 --hash=sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c\r\nplatformdirs==4.11.5 --hash=sha256:89f8d42695853b89c7170bd49bc3dc593f98a71e695ede88e06a3b247bc4563b\r\npooch==1.9.0 --hash=sha256:f265597baa9f760d25ceb29d0beb8186c243d6607b0f60b83ecf14078dbc703b\r\nprotobuf==7.36.0 --hash=sha256:1781cc1de61249b750848029bca452c0a8b7e990080316b9bbc2518b2117b488\r\npycparser==3.0 --hash=sha256:b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992\r\npycryptodome==3.23.0 --hash=sha256:c75b52aacc6c0c260f204cbdd834f76edc9fb0d8e0da9fbf8352ef58202564e2\r\nPygments==2.21.0 --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9\r\npynndescent==0.6.0 --hash=sha256:dc8c74844e4c7f5cbd1e0cd6909da86fdc789e6ff4997336e344779c3d5538ef\r\nPyYAML==6.0.3 --hash=sha256:5fcd34e47f6e0b794d17de1b4ff496c00986e1c83f7ab2fb8fcfe9616ff7477b\r\nRapidFuzz==3.14.6 --hash=sha256:cfca36e4612208875e08611a779164b6cb8900ab8bbd3d82d4cfdfae9efbfac9\r\nregex==2026.8.31 --hash=sha256:dbed5cea80c5a67c3f95f16d011d68174eb81a5efccf87a3ad0822b79d74baae\r\nrequests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0\r\nrich==15.0.0 --hash=sha256:33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb\r\nsafetensors==0.8.0 --hash=sha256:096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f\r\nscikit-learn==1.9.0 --hash=sha256:4306775fad04cc4b472a1b15af1ae9cede1540fbfcc17fbce3767cd8dc7ae283\r\nscipy==1.17.1 --hash=sha256:41b71f4a3a4cab9d366cd9065b288efc4d4f3c0b37a91a8e0947fb5bd7f31d87\r\nsentencepiece==0.2.2 --hash=sha256:7c6e7bf684dc12145bfa685d3060beaea55139134ba848289bee514ed42e7383\r\nsetuptools==81.0.0 --hash=sha256:fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6\r\nshellingham==1.5.4 --hash=sha256:7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686\r\nsix==1.17.0 --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274\r\nsoundfile==0.14.0 --hash=sha256:299491d3499460fb1b74bb4bd78b57ffc2d243a5fafa7b6ec1b264875c78453e\r\nsoxr==1.1.0 --hash=sha256:6ae2a174bffea94e8ead857dad85999d3f49f091774dbad5b046c0417d7092f4\r\nsympy==1.14.0 --hash=sha256:e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5\r\ntensorboardX==2.6.5 --hash=sha256:c10b891d00af306537cb8b58a039b2ba41571f0da06f433a41c4ca8d6abe1373\r\nthreadpoolctl==3.6.0 --hash=sha256:43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb\r\ntiktoken==0.14.0 --hash=sha256:087538c080e5ff421abd3a0785ed63c5111d06af98e6cd0d374dbe5969147ca3\r\ntokenizers==0.23.1 --hash=sha256:e7bfaf995c1bdbbd21d13539decb6650967013759318627d85daeb7881af16b7\r\ntorch==2.11.0+cpu --hash=sha256:1abeaa46fa7532ed35ed79146f4de5d7a9d4b30462c98052ea4ddfe781ea3eca\r\ntorch-complex==0.4.4 --hash=sha256:6ab4ecd4f3a16e3adb70a7f7cd2e769a9dfd07d7a8e27d04ff9c621ebbe34b13\r\ntorchaudio==2.11.0+cpu --hash=sha256:95d517bd1a0a28dacd1c37550ced95cab64f3a7a4ef9b8219b41049388a71163\r\ntqdm==4.70.0 --hash=sha256:7f585706bfddbdebf89daac705b2dfcc16890130727d3197ca62c732b4310953\r\ntransformers==5.16.1 --hash=sha256:2f2d5b98a5ad3718713653734298fa620754ed683702a635ebb587df3ed29c7e\r\ntyper==0.27.2 --hash=sha256:b3a5fc4342d5fc8fda8fc3010b1cf117e9249aab7fae800c2eff62fd3842d97d\r\ntyping_extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8\r\numap-learn==0.5.12 --hash=sha256:f2a85d2a2adcb52b541bed9b27a23ca169b56bb1b23283abeebfb8dfb8a42fe5\r\nurllib3==2.7.0 --hash=sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897\r\nwebsockets==17.1 --hash=sha256:617243e19a0992095956f406ee9cd3bc4ba92862d83cb1d83bb59ce574412bec\r\nwheel==0.48.0 --hash=sha256:3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab\r\npip==26.3.1 --hash=sha256:5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb\r\n"
+          },
+          "accelerators": {
+            "cuda": {
+              "installation": {
+                "constraintFile": "installer/component-locks/funasr-cuda-1.4.29.txt",
+                "constraintSha256": "53be95999817f59565519955e4b8f43d88284577ed37259a8dc6056afec5a5c8",
+                "constraintContent": "aliyun-python-sdk-core==2.16.1 --hash=sha256:0f25a6e8ec1ea29c76610278cff81cbff85149a6e692bf2398a6f9b77e5e7424\r\naliyun-python-sdk-kms==2.16.5 --hash=sha256:24b6cdc4fd161d2942619479c8d050c63ea9cd22b044fe33b60bbb60153786f0\r\nannotated-doc==0.0.5 --hash=sha256:117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101\r\nantlr4-python3-runtime==4.9.3 --hash=sha256:f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b\r\nanyio==4.14.2 --hash=sha256:9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494\r\naudioread==3.1.0 --hash=sha256:b30d1df6c5d3de5dcef0fb0e256f6ea17bdcf5f979408df0297d8a408e2971b4\r\ncertifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f\r\ncffi==2.1.1 --hash=sha256:f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a\r\ncharset-normalizer==3.5.1 --hash=sha256:3617ac3cfd8b9888f145ad89dd6e692285834b0201c6074a5eeaad3fd4d668c2\r\nclick==8.5.0 --hash=sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360\r\ncolorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6\r\ncrcmod==1.7 --hash=sha256:dc7051a0db5f2bd48665a990d3ec1cc305a466a77358ca4492826f41f283601e\r\ncryptography==50.0.1 --hash=sha256:aed8db4f6d71c51efb89530e12d9464e7bf2923d46c3205dc794a2a93f8c0648\r\ndecorator==5.3.1 --hash=sha256:f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c\r\nfilelock==3.32.4 --hash=sha256:22e58ca3b1ae3b98993b762d7338367ae64fe50252bf78d59da3bfebcdf1cedd\r\nfsspec==2026.7.0 --hash=sha256:b57ddbafedfaef7018c1ecab32aa200a9d7ca26b77965f64e48b70061249d279\r\nfunasr==1.4.29 --hash=sha256:3a9c233218c12fce95fb15717cc881c30a223877f5c6809e33256b1aa57c56e7\r\nh11==0.16.0 --hash=sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86\r\nhf-xet==1.6.0 --hash=sha256:fb4fadde1b2b70bf4c0c14a6dccbe7194b1c28947fefd5bbe3fed9d940676c3b\r\nhttpcore==1.0.9 --hash=sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55\r\nhttpx==0.28.1 --hash=sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad\r\nhuggingface_hub==1.29.0 --hash=sha256:b00f7782afc14db4bc6572763810a635bdfbab8623d957bfb553bd18e03852cd\r\nhydra-core==1.3.6 --hash=sha256:55951f49c7e19c29f4281cce2eeaa6e73ef6c5620093a4efb402a7e4b839fc38\r\nidna==3.19 --hash=sha256:815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4\r\njaconv==0.5.0 --hash=sha256:2914114fe761ca49fc7089e25e6ad4a400c26f262ffce84e13b176916b71610a\r\njamo==0.4.1 --hash=sha256:d4b94fd23324c606ed2fbc4037c603e2c3a7ae9390c05d3473aea1ccb6b1c3fb\r\njieba==0.42.1 --hash=sha256:055ca12f62674fafed09427f176506079bc135638a14e23e25be909131928db2\r\nJinja2==3.1.6 --hash=sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67\r\njmespath==1.1.0 --hash=sha256:a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64\r\njoblib==1.5.3 --hash=sha256:5fc3c5039fc5ca8c0276333a188bbd59d6b7ab37fe6632daa76bc7f9ec18e713\r\nkaldiio==2.18.1 --hash=sha256:397a4cd18977acaae7acabfba6807ee0a6978c620064381a266eac15b3c1a0a0\r\nlazy-loader==0.5 --hash=sha256:ab0ea149e9c554d4ffeeb21105ac60bed7f3b4fd69b1d2360a4add51b170b005\r\nlibrosa==0.11.0 --hash=sha256:0b6415c4fd68bff4c29288abe67c6d80b587e0e1e2cfb0aad23e4559504a7fa1\r\nllvmlite==0.49.0 --hash=sha256:3a9c9e3af4e214acfefa4f73ebe7bc3fb35854a62b654edb3953f5ae33c08ba3\r\nmarkdown-it-py==4.2.0 --hash=sha256:9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a\r\nMarkupSafe==3.0.3 --hash=sha256:26a5784ded40c9e318cfc2bdb30fe164bdb8665ded9cd64d500a34fb42067b1c\r\nmdurl==0.1.2 --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8\r\nmodelscope==1.39.1 --hash=sha256:c1567b9d319b11d815832d13c11f71a6413b19cf6374cef6937c54d830552a97\r\nmodelscope-hub==0.3.0 --hash=sha256:024952bb3a3cdb1a547455653fd676da5078b6b01664aac0b565d299e38fa729\r\nmpmath==1.3.0 --hash=sha256:a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c\r\nmsgpack==1.2.2 --hash=sha256:b68614fba0570349833b7dd999ff0aed4e5cc8d9eb6e3a7d4527be33c65e33d3\r\nnarwhals==2.25.0 --hash=sha256:1f0f403e8c7e4463cde9bfe78b12fdd809e3ae3dda6d9b2f802934fb9c7a6a8f\r\nnetworkx==3.6.1 --hash=sha256:d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762\r\nnumba==0.67.0 --hash=sha256:50e2b72406c18cda5dd7431b0082cb85ea94e06c64c33607248fc8bef92cfb81\r\nnumpy==1.26.4 --hash=sha256:08beddf13648eb95f8d867350f6a018a4be2e5ad54c8d8caed89ebca558b2818\r\nomegaconf==2.3.1 --hash=sha256:3d701d14e9a8828f1edd28bb70b725908b34277cdd72cf7d6a83f94dadc6b6a0\r\noss2==2.19.1 --hash=sha256:a8ab9ee7eb99e88a7e1382edc6ea641d219d585a7e074e3776e9dec9473e59c1\r\npackaging==26.3 --hash=sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c\r\nplatformdirs==4.11.5 --hash=sha256:89f8d42695853b89c7170bd49bc3dc593f98a71e695ede88e06a3b247bc4563b\r\npooch==1.9.0 --hash=sha256:f265597baa9f760d25ceb29d0beb8186c243d6607b0f60b83ecf14078dbc703b\r\nprotobuf==7.36.0 --hash=sha256:1781cc1de61249b750848029bca452c0a8b7e990080316b9bbc2518b2117b488\r\npycparser==3.0 --hash=sha256:b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992\r\npycryptodome==3.23.0 --hash=sha256:c75b52aacc6c0c260f204cbdd834f76edc9fb0d8e0da9fbf8352ef58202564e2\r\nPygments==2.21.0 --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9\r\npynndescent==0.6.0 --hash=sha256:dc8c74844e4c7f5cbd1e0cd6909da86fdc789e6ff4997336e344779c3d5538ef\r\nPyYAML==6.0.3 --hash=sha256:5fcd34e47f6e0b794d17de1b4ff496c00986e1c83f7ab2fb8fcfe9616ff7477b\r\nRapidFuzz==3.14.6 --hash=sha256:cfca36e4612208875e08611a779164b6cb8900ab8bbd3d82d4cfdfae9efbfac9\r\nregex==2026.8.31 --hash=sha256:dbed5cea80c5a67c3f95f16d011d68174eb81a5efccf87a3ad0822b79d74baae\r\nrequests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0\r\nrich==15.0.0 --hash=sha256:33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb\r\nsafetensors==0.8.0 --hash=sha256:096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f\r\nscikit-learn==1.9.0 --hash=sha256:4306775fad04cc4b472a1b15af1ae9cede1540fbfcc17fbce3767cd8dc7ae283\r\nscipy==1.17.1 --hash=sha256:41b71f4a3a4cab9d366cd9065b288efc4d4f3c0b37a91a8e0947fb5bd7f31d87\r\nsentencepiece==0.2.2 --hash=sha256:7c6e7bf684dc12145bfa685d3060beaea55139134ba848289bee514ed42e7383\r\nsetuptools==81.0.0 --hash=sha256:fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6\r\nshellingham==1.5.4 --hash=sha256:7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686\r\nsix==1.17.0 --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274\r\nsoundfile==0.14.0 --hash=sha256:299491d3499460fb1b74bb4bd78b57ffc2d243a5fafa7b6ec1b264875c78453e\r\nsoxr==1.1.0 --hash=sha256:6ae2a174bffea94e8ead857dad85999d3f49f091774dbad5b046c0417d7092f4\r\nsympy==1.14.0 --hash=sha256:e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5\r\ntensorboardX==2.6.5 --hash=sha256:c10b891d00af306537cb8b58a039b2ba41571f0da06f433a41c4ca8d6abe1373\r\nthreadpoolctl==3.6.0 --hash=sha256:43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb\r\ntiktoken==0.14.0 --hash=sha256:087538c080e5ff421abd3a0785ed63c5111d06af98e6cd0d374dbe5969147ca3\r\ntokenizers==0.23.1 --hash=sha256:e7bfaf995c1bdbbd21d13539decb6650967013759318627d85daeb7881af16b7\r\ntorch==2.11.0+cu128 --hash=sha256:7c78215c3af4f62e63f2b2e360f1722fc719b0853c7ac22666483d9810613a4c\r\ntorch-complex==0.4.4 --hash=sha256:6ab4ecd4f3a16e3adb70a7f7cd2e769a9dfd07d7a8e27d04ff9c621ebbe34b13\r\ntorchaudio==2.11.0+cu128 --hash=sha256:e0203d44b6dcf4c59f2ce38f997616e663b2a23a9e0b20ebb90ea0c787b5e86a\r\ntqdm==4.70.0 --hash=sha256:7f585706bfddbdebf89daac705b2dfcc16890130727d3197ca62c732b4310953\r\ntransformers==5.16.1 --hash=sha256:2f2d5b98a5ad3718713653734298fa620754ed683702a635ebb587df3ed29c7e\r\ntyper==0.27.2 --hash=sha256:b3a5fc4342d5fc8fda8fc3010b1cf117e9249aab7fae800c2eff62fd3842d97d\r\ntyping_extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8\r\numap-learn==0.5.12 --hash=sha256:f2a85d2a2adcb52b541bed9b27a23ca169b56bb1b23283abeebfb8dfb8a42fe5\r\nurllib3==2.7.0 --hash=sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897\r\nwebsockets==17.1 --hash=sha256:617243e19a0992095956f406ee9cd3bc4ba92862d83cb1d83bb59ce574412bec\r\nwheel==0.48.0 --hash=sha256:3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab\r\npip==26.3.1 --hash=sha256:5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb\r\n"
+              },
+              "torchIndex": "https://download.pytorch.org/whl/cu128"
+            }
+          },
+          "source": {
+            "registry": "https://pypi.org/project/funasr/1.4.29/",
+            "artifactUrl": "https://files.pythonhosted.org/packages/97/fc/80048d657335f8d049504186d9834fd08b5310c7ce2f6a03161d0a9d1889/funasr-1.4.29-py3-none-any.whl",
+            "artifactSha256": "3a9c233218c12fce95fb15717cc881c30a223877f5c6809e33256b1aa57c56e7",
+            "release": "https://github.com/modelscope/FunASR/releases/tag/v1.4.29"
+          }
+        },
+        {
+          "id": "officecli",
+          "revision": 1,
+          "kind": "binary",
+          "platform": "win32-x64",
+          "verifiedVersion": "1.0.164",
+          "name": "Office 文件预览",
+          "verifiedAt": "2026-12-11",
+          "source": {
+            "registry": "https://github.com/iOfficeAI/OfficeCLI",
+            "release": "https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.164",
+            "artifactUrl": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-win-x64.exe",
+            "licenseUrl": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/v1.0.164/LICENSE",
+            "noticeUrl": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/v1.0.164/NOTICE",
+            "artifactSha256": "fe24634f2472e95c7a23b98b0a0e9575e59620aa5661c5b3f0600c506972d102",
+            "licenseSha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
+            "noticeSha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
+          },
+          "mirrors": {
+            "artifactUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.164/fe24634f2472e95c7a23b98b0a0e9575e59620aa5661c5b3f0600c506972d102/officecli.exe",
+            "licenseUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.164/7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1/LICENSE",
+            "noticeUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.164/3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b/NOTICE"
+          },
+          "verification": {
+            "realInference": true,
+            "contract": "officecli-readonly-preview-v1",
+            "fixture": "generated-docx-xlsx-pptx",
+            "expectedVersion": "1.0.164",
+            "formats": [
+              "docx",
+              "xlsx",
+              "pptx"
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "fileEditorUpdates": [
     {
       "schema": 1,
@@ -172,22 +292,29 @@
       "mirror": "https://raw.githubusercontent.com/FeixueCode/miaoclaw-releases/main/provider-catalog/provider-catalog-2026-11-25.1.json",
       "sha256": "7043dc608c72f11bbe2338147725cfd6dc9cbe13ae7d3fa548fcfbc7354b12a0",
       "minAppVersion": "4.4.2-4"
+    },
+    {
+      "version": "2026-12-11.1",
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/provider-catalog/provider-catalog-2026-12-11.1.json",
+      "mirror": "https://raw.githubusercontent.com/FeixueCode/miaoclaw-releases/main/provider-catalog/provider-catalog-2026-12-11.1.json",
+      "sha256": "02654b110a57486ca650be7feff82b993bb48552f6785cd5f759ba663b741800",
+      "minAppVersion": "4.4.2-7"
     }
   ],
   "latest": {
-    "version": "4.4.2-6",
-    "displayVersion": "4.4.2v6",
-    "notes": "# Miaoclaw 4.4.2v6\n\n联网回答下方现在只显示“查看 N 个来源”。想核对某条信息时，点开就能看到来源标题和网站，点标题可打开原网页。有摘要的条目可以单独展开。\n\n本次 Windows 更新使用完整安装包，同时更新了 PDF 阅读组件。更新后重启妙爪，即可在新旧对话中使用这个入口。原账户的数据、对话和文件会保留。手机再次打开妙爪时会检查界面更新，原有配对可以继续使用。",
+    "version": "4.4.2-7",
+    "displayVersion": "4.4.2v7",
+    "notes": "# 妙爪 4.4.2v7\n\n在「设置 → 模型与能力 → 模型 API」点「刷新模型」，就能查找供应商刚上线的型号。已保存的普通 API 也会定期刷新。完整读到模型列表后，每次最多自动验证两个用途未明的新型号。通过文本校验后即可在对话里选择，当前默认型号保持不变。套餐连接由你手动验证。\n\n阶跃星辰的国内站、国际站及各自的 Step Plan 分开配置。已有国内站连接沿用原地址、Key 和默认模型。正式版 `step-5` 和 `step-5-preview` 有各自的思考档位。正式版和预览版返回的型号会与所选型号核对。\n\n服务商菜单会显示「测试连接」使用的常用型号。展开列表后，可在具体型号旁点「测试对话」，也可分别验证看图和工具调用。「验证工具调用」只使用临时票号，检查模型能否给出正确参数并使用工具返回值。没有可见正文时，任务记录保留接口结束状态。接口明确指出输出预算字段改名时，妙爪会在当前型号试用新字段，文本验证通过后才保存。\n\n本次使用已有账户实测了阶跃国内站 Step 5 的文本、多轮、图片和工具调用。国际站已核对官方协议及请求格式，本次未做国际站账户实测。\n\n本次 Windows 更新使用完整安装包。安装后重启妙爪即可使用新版。原账户的数据、对话、文件、服务商连接和默认型号都会保留。手机端重新打开妙爪即可检查界面更新，原有配对可以继续使用。",
     "minSupported": "2.0.0",
     "full": {
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.2-6/Miaoclaw-Setup-4.4.2-6.exe",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.2-6/Miaoclaw-Setup-4.4.2-6.exe",
-      "sha256": "519ae85cd391fd2b7e1470d339ec7313bd8c300d6bbfb0d15245941ade31dce1",
-      "sizeBytes": 591564962
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.2-7/Miaoclaw-Setup-4.4.2-7.exe",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.2-7/Miaoclaw-Setup-4.4.2-7.exe",
+      "sha256": "7c88116c2fd265c2cdd264d453c903769358b7b8b559a68816af41e49a745164",
+      "sizeBytes": 591418539
     },
     "android": {
       "shellVersion": "0.5.2",
-      "feVersion": "4.4.2+web.6",
+      "feVersion": "4.4.2+web.7",
       "sha256": "425cecccb4f450b360e6d6ae3a8e40fd6a90f4f7f8d8ee7d26697b1899b3b198",
       "sizeBytes": 6260807,
       "url": "https://app.miao-claw.com/dl/Miaoclaw-android-0.5.2.apk",
@@ -198,8 +325,8 @@
     "schema": "miaoclaw.update-manifest/v1",
     "algorithm": "Ed25519",
     "keyId": "21f6555f00fe464ad19341807d341de9fece2505beff9e8503f350fc2cda1d61",
-    "sequence": 1796617042053,
-    "version": "4.4.2-6",
-    "value": "2XkTBergbYq42ljA9HAF7bp/Z8V0Ra0sxmsLvTIAk3RkIOGUXjagkUvgFOrv5Q55Z1SdvGQfauH6HxeM20Q1AQ=="
+    "sequence": 1796967326780,
+    "version": "4.4.2-7",
+    "value": "p/VmhkHh3HOwhFHQvbsn35868xTe3urrCcDI7CyR551hUS52716HGizj0dwIgtdSP7werQGLp4A+O/RzJC3fCg=="
   }
 }
