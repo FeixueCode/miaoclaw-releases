@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "miaoclaw",
-  "publishedAt": "2026-12-11T05:35:26.780Z",
+  "publishedAt": "2026-12-12T14:13:48.499Z",
   "resources": [
     {
       "id": "ocr",
@@ -294,27 +294,34 @@
       "minAppVersion": "4.4.2-4"
     },
     {
-      "version": "2026-12-11.1",
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/provider-catalog/provider-catalog-2026-12-11.1.json",
-      "mirror": "https://raw.githubusercontent.com/FeixueCode/miaoclaw-releases/main/provider-catalog/provider-catalog-2026-12-11.1.json",
-      "sha256": "02654b110a57486ca650be7feff82b993bb48552f6785cd5f759ba663b741800",
+      "version": "2026-12-12.1",
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/provider-catalog/provider-catalog-2026-12-12.1.json",
+      "mirror": "https://raw.githubusercontent.com/FeixueCode/miaoclaw-releases/main/provider-catalog/provider-catalog-2026-12-12.1.json",
+      "sha256": "2c7c7eaffc114ef1078d18353a49eba447ef322cee7a63af43805410acea5346",
       "minAppVersion": "4.4.2-7"
     }
   ],
   "latest": {
-    "version": "4.4.2-7",
-    "displayVersion": "4.4.2v7",
-    "notes": "# 妙爪 4.4.2v7\n\n在「设置 → 模型与能力 → 模型 API」点「刷新模型」，就能查找供应商刚上线的型号。已保存的普通 API 也会定期刷新。完整读到模型列表后，每次最多自动验证两个用途未明的新型号。通过文本校验后即可在对话里选择，当前默认型号保持不变。套餐连接由你手动验证。\n\n阶跃星辰的国内站、国际站及各自的 Step Plan 分开配置。已有国内站连接沿用原地址、Key 和默认模型。正式版 `step-5` 和 `step-5-preview` 有各自的思考档位。正式版和预览版返回的型号会与所选型号核对。\n\n服务商菜单会显示「测试连接」使用的常用型号。展开列表后，可在具体型号旁点「测试对话」，也可分别验证看图和工具调用。「验证工具调用」只使用临时票号，检查模型能否给出正确参数并使用工具返回值。没有可见正文时，任务记录保留接口结束状态。接口明确指出输出预算字段改名时，妙爪会在当前型号试用新字段，文本验证通过后才保存。\n\n本次使用已有账户实测了阶跃国内站 Step 5 的文本、多轮、图片和工具调用。国际站已核对官方协议及请求格式，本次未做国际站账户实测。\n\n本次 Windows 更新使用完整安装包。安装后重启妙爪即可使用新版。原账户的数据、对话、文件、服务商连接和默认型号都会保留。手机端重新打开妙爪即可检查界面更新，原有配对可以继续使用。",
+    "version": "4.4.3",
+    "displayVersion": "4.4.3",
+    "notes": "# 妙爪 4.4.3\n\n- 长对话快到容量上限时，妙爪会更准确地计算可用空间。原先有些还能继续的请求会提前中断，现在可以继续处理。点开输入区的上下文用量，还能看到这一轮是否带入了长期记忆。\n- 打开归档、连续翻看历史搜索结果和朗读时插话，减少了重复读取。手机打开很长的会话时，电脑可以分段传送完整内容。遇到会话过大或传输中断时，手机会提示你重试。\n- 服务商刚上线的型号可以在「设置 → 模型与能力 → 模型 API」里刷新或手动添加。对话、看图和工具调用分别验证。换了地址或密钥，请在新连接上重新验证。原来的默认型号和已有连接地址保持不变。\n- 在同一连接上刷新模型列表，已手动接入的对话型号会保留。\n- 修复了自动朗读长回答时内存持续上涨、播放可能中断的问题。切换会话后，点击「返回朗读来源」可回到正在朗读的那条回答。\n- 修复了部分旧版文字识别（OCR）组件无法手动升级的问题。原组件可以继续使用，由你决定是否升级。\n\n更新后请重启妙爪。手机端关闭后重新打开即可，Android 无需重装。继续使用原账户，已有会话、记忆、文件和配对数据都会保留。",
     "minSupported": "2.0.0",
     "full": {
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.2-7/Miaoclaw-Setup-4.4.2-7.exe",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.2-7/Miaoclaw-Setup-4.4.2-7.exe",
-      "sha256": "7c88116c2fd265c2cdd264d453c903769358b7b8b559a68816af41e49a745164",
-      "sizeBytes": 591418539
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3/Miaoclaw-Setup-4.4.3.exe",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3/Miaoclaw-Setup-4.4.3.exe",
+      "sha256": "53694016fdd63dc3d7b7bd040fe682a30f6a41efcc24dec54cd65072a12edf6d",
+      "sizeBytes": 591472190
+    },
+    "hot": {
+      "baseline": "4.4.2-7",
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3/miaoclaw-hot-4.4.3.zip",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3/miaoclaw-hot-4.4.3.zip",
+      "sha256": "7acd9b533ed64838fe595484824b2dfabdde09cada87b6d65bac98cbffb5ffd6",
+      "sizeBytes": 158767661
     },
     "android": {
       "shellVersion": "0.5.2",
-      "feVersion": "4.4.2+web.7",
+      "feVersion": "4.4.3",
       "sha256": "425cecccb4f450b360e6d6ae3a8e40fd6a90f4f7f8d8ee7d26697b1899b3b198",
       "sizeBytes": 6260807,
       "url": "https://app.miao-claw.com/dl/Miaoclaw-android-0.5.2.apk",
@@ -325,8 +332,8 @@
     "schema": "miaoclaw.update-manifest/v1",
     "algorithm": "Ed25519",
     "keyId": "21f6555f00fe464ad19341807d341de9fece2505beff9e8503f350fc2cda1d61",
-    "sequence": 1796967326780,
-    "version": "4.4.2-7",
-    "value": "p/VmhkHh3HOwhFHQvbsn35868xTe3urrCcDI7CyR551hUS52716HGizj0dwIgtdSP7werQGLp4A+O/RzJC3fCg=="
+    "sequence": 1797084828499,
+    "version": "4.4.3",
+    "value": "Gcsr5PAqhRiSaZdpkYpsB9zy2qVrjgXAVyNK48Snrl2axb9qCrldmdD8x6t5xlfaJixRGFyhmDNsfRMRB33SBQ=="
   }
 }
