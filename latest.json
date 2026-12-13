@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "miaoclaw",
-  "publishedAt": "2026-12-12T14:13:48.499Z",
+  "publishedAt": "2026-12-13T07:00:49.068Z",
   "resources": [
     {
       "id": "ocr",
@@ -302,26 +302,26 @@
     }
   ],
   "latest": {
-    "version": "4.4.3",
-    "displayVersion": "4.4.3",
-    "notes": "# 妙爪 4.4.3\n\n- 长对话快到容量上限时，妙爪会更准确地计算可用空间。原先有些还能继续的请求会提前中断，现在可以继续处理。点开输入区的上下文用量，还能看到这一轮是否带入了长期记忆。\n- 打开归档、连续翻看历史搜索结果和朗读时插话，减少了重复读取。手机打开很长的会话时，电脑可以分段传送完整内容。遇到会话过大或传输中断时，手机会提示你重试。\n- 服务商刚上线的型号可以在「设置 → 模型与能力 → 模型 API」里刷新或手动添加。对话、看图和工具调用分别验证。换了地址或密钥，请在新连接上重新验证。原来的默认型号和已有连接地址保持不变。\n- 在同一连接上刷新模型列表，已手动接入的对话型号会保留。\n- 修复了自动朗读长回答时内存持续上涨、播放可能中断的问题。切换会话后，点击「返回朗读来源」可回到正在朗读的那条回答。\n- 修复了部分旧版文字识别（OCR）组件无法手动升级的问题。原组件可以继续使用，由你决定是否升级。\n\n更新后请重启妙爪。手机端关闭后重新打开即可，Android 无需重装。继续使用原账户，已有会话、记忆、文件和配对数据都会保留。",
+    "version": "4.4.3-1",
+    "displayVersion": "4.4.3v1",
+    "notes": "# 妙爪 4.4.3v1\n\n- 修复普通对话和语音对话中插图位置显示一长串文件地址的问题。电脑和手机会在正文引用图片的地方显示插图，点击即可放大。没有插入正文的图片仍在回答末尾。\n- 重新打开历史对话时，只要原回复里引用的图片仍可用，就能在原来的段落看到它，无需重新生成。\n- 自动朗读、点击「朗读」和选择「完整朗读原文」都会跳过插图的文件地址。\n\n请按电脑端的更新提示安装并重启妙爪。手机端关闭后重新打开即可检查更新。已有的 Android 正式版 0.5.2 无需重装。本次更新不影响原账户、会话、文件和手机配对。",
     "minSupported": "2.0.0",
     "full": {
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3/Miaoclaw-Setup-4.4.3.exe",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3/Miaoclaw-Setup-4.4.3.exe",
-      "sha256": "53694016fdd63dc3d7b7bd040fe682a30f6a41efcc24dec54cd65072a12edf6d",
-      "sizeBytes": 591472190
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3-1/Miaoclaw-Setup-4.4.3-1.exe",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3-1/Miaoclaw-Setup-4.4.3-1.exe",
+      "sha256": "7ad4118727c228f2d4cae38971c65cebc146fded54c3f90630ebcd9dc7822942",
+      "sizeBytes": 591480642
     },
     "hot": {
       "baseline": "4.4.2-7",
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3/miaoclaw-hot-4.4.3.zip",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3/miaoclaw-hot-4.4.3.zip",
-      "sha256": "7acd9b533ed64838fe595484824b2dfabdde09cada87b6d65bac98cbffb5ffd6",
-      "sizeBytes": 158767661
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3-1/miaoclaw-hot-4.4.3-1.zip",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3-1/miaoclaw-hot-4.4.3-1.zip",
+      "sha256": "0e8dca32f4fc40f5db7a5f3f35ed5d57ff8316b7d8df222d00b5ede0dad8b9a9",
+      "sizeBytes": 158772374
     },
     "android": {
       "shellVersion": "0.5.2",
-      "feVersion": "4.4.3",
+      "feVersion": "4.4.3+web.1",
       "sha256": "425cecccb4f450b360e6d6ae3a8e40fd6a90f4f7f8d8ee7d26697b1899b3b198",
       "sizeBytes": 6260807,
       "url": "https://app.miao-claw.com/dl/Miaoclaw-android-0.5.2.apk",
@@ -332,8 +332,8 @@
     "schema": "miaoclaw.update-manifest/v1",
     "algorithm": "Ed25519",
     "keyId": "21f6555f00fe464ad19341807d341de9fece2505beff9e8503f350fc2cda1d61",
-    "sequence": 1797084828499,
-    "version": "4.4.3",
-    "value": "Gcsr5PAqhRiSaZdpkYpsB9zy2qVrjgXAVyNK48Snrl2axb9qCrldmdD8x6t5xlfaJixRGFyhmDNsfRMRB33SBQ=="
+    "sequence": 1797145249068,
+    "version": "4.4.3-1",
+    "value": "216FDsGtZfYVT51z8/6+r1A4740hSmcLLXcveRpnc7FMF4VxOBZdQvforH25jEr6SpKL4LyDEQTkv7uxSbuECQ=="
   }
 }
