@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "miaoclaw",
-  "publishedAt": "2026-12-15T04:17:34.359Z",
+  "publishedAt": "2026-12-13T07:00:49.068Z",
   "resources": [
     {
       "id": "ocr",
@@ -204,29 +204,29 @@
           "revision": 1,
           "kind": "binary",
           "platform": "win32-x64",
-          "verifiedVersion": "1.0.165",
+          "verifiedVersion": "1.0.164",
           "name": "Office 文件预览",
-          "verifiedAt": "2026-12-15",
+          "verifiedAt": "2026-12-11",
           "source": {
             "registry": "https://github.com/iOfficeAI/OfficeCLI",
-            "release": "https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.165",
-            "artifactUrl": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.165/officecli-win-x64.exe",
-            "licenseUrl": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/v1.0.165/LICENSE",
-            "noticeUrl": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/v1.0.165/NOTICE",
-            "artifactSha256": "cd983991c456c820fc85121dabcf4694d58a86a627821cbdde3b4c5452688ed5",
+            "release": "https://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.164",
+            "artifactUrl": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.164/officecli-win-x64.exe",
+            "licenseUrl": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/v1.0.164/LICENSE",
+            "noticeUrl": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/v1.0.164/NOTICE",
+            "artifactSha256": "fe24634f2472e95c7a23b98b0a0e9575e59620aa5661c5b3f0600c506972d102",
             "licenseSha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1",
             "noticeSha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
           },
           "mirrors": {
-            "artifactUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.165/cd983991c456c820fc85121dabcf4694d58a86a627821cbdde3b4c5452688ed5/officecli.exe",
-            "licenseUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.165/7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1/LICENSE",
-            "noticeUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.165/3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b/NOTICE"
+            "artifactUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.164/fe24634f2472e95c7a23b98b0a0e9575e59620aa5661c5b3f0600c506972d102/officecli.exe",
+            "licenseUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.164/7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1/LICENSE",
+            "noticeUrl": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/components/officecli/1.0.164/3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b/NOTICE"
           },
           "verification": {
             "realInference": true,
             "contract": "officecli-readonly-preview-v1",
             "fixture": "generated-docx-xlsx-pptx",
-            "expectedVersion": "1.0.165",
+            "expectedVersion": "1.0.164",
             "formats": [
               "docx",
               "xlsx",
@@ -294,27 +294,34 @@
       "minAppVersion": "4.4.2-4"
     },
     {
-      "version": "2026-12-15.1",
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/provider-catalog/provider-catalog-2026-12-15.1.json",
-      "mirror": "https://raw.githubusercontent.com/FeixueCode/miaoclaw-releases/main/provider-catalog/provider-catalog-2026-12-15.1.json",
-      "sha256": "efda3a3ec39b4d4f55c6bd0b0acb89f449371362998e665b9bbb35cdf2988978",
+      "version": "2026-12-12.1",
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/provider-catalog/provider-catalog-2026-12-12.1.json",
+      "mirror": "https://raw.githubusercontent.com/FeixueCode/miaoclaw-releases/main/provider-catalog/provider-catalog-2026-12-12.1.json",
+      "sha256": "2c7c7eaffc114ef1078d18353a49eba447ef322cee7a63af43805410acea5346",
       "minAppVersion": "4.4.2-7"
     }
   ],
   "latest": {
-    "version": "4.4.3-2",
-    "displayVersion": "4.4.3v2",
-    "notes": "# 妙爪 4.4.3v2\n\n- DeepSeek 官方接口的 Flash 已更新为 V4.1 Flash 1214。原来的 `deepseek-flash` 继续可用，无需换 Key 或重选默认模型。\n- 在「设置 → 模型与能力 → 模型 API」点「刷新模型」，或等妙爪定期刷新。即使型号 ID 不变，妙爪也会核对 DeepSeek 官方型号表和更新日志。两处一致时，模型卡片会显示已核实的版本和发布日期。暂时无法核实时保留上次记录。\n- 修复旧连接可能遮住新版模型信息的问题。自定义名称和手动参数会保留。中转地址不会自动套用官方版本。\n- 修复定时任务文件损坏时，妙爪把空清单写回的问题。现在会保留原文件、暂停执行并提示核对。正常保存时在私人空间保留一份恢复副本，空闲时不再反复写入。\n- 定时任务会显示运行电脑的时区和 UTC 偏移，方便在电脑和手机上核对执行时间。\n\n本次还更新了文档处理组件。请按电脑端提示下载完整安装包，覆盖安装后重启妙爪。手机端关闭后重新打开即可检查更新。已有的 Android 正式版 0.5.2 无需重装。本次更新不影响原账户、会话、文件和手机配对。",
+    "version": "4.4.3-1",
+    "displayVersion": "4.4.3v1",
+    "notes": "# 妙爪 4.4.3v1\n\n- 修复普通对话和语音对话中插图位置显示一长串文件地址的问题。电脑和手机会在正文引用图片的地方显示插图，点击即可放大。没有插入正文的图片仍在回答末尾。\n- 重新打开历史对话时，只要原回复里引用的图片仍可用，就能在原来的段落看到它，无需重新生成。\n- 自动朗读、点击「朗读」和选择「完整朗读原文」都会跳过插图的文件地址。\n\n请按电脑端的更新提示安装并重启妙爪。手机端关闭后重新打开即可检查更新。已有的 Android 正式版 0.5.2 无需重装。本次更新不影响原账户、会话、文件和手机配对。",
     "minSupported": "2.0.0",
     "full": {
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3-2/Miaoclaw-Setup-4.4.3-2.exe",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3-2/Miaoclaw-Setup-4.4.3-2.exe",
-      "sha256": "2689b9353d7aa65fe580a01af74224805986a0179c0ba271e4a20d15ce48cb70",
-      "sizeBytes": 591432611
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3-1/Miaoclaw-Setup-4.4.3-1.exe",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3-1/Miaoclaw-Setup-4.4.3-1.exe",
+      "sha256": "7ad4118727c228f2d4cae38971c65cebc146fded54c3f90630ebcd9dc7822942",
+      "sizeBytes": 591480642
+    },
+    "hot": {
+      "baseline": "4.4.2-7",
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.4.3-1/miaoclaw-hot-4.4.3-1.zip",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.4.3-1/miaoclaw-hot-4.4.3-1.zip",
+      "sha256": "0e8dca32f4fc40f5db7a5f3f35ed5d57ff8316b7d8df222d00b5ede0dad8b9a9",
+      "sizeBytes": 158772374
     },
     "android": {
       "shellVersion": "0.5.2",
-      "feVersion": "4.4.3+web.2",
+      "feVersion": "4.4.3+web.1",
       "sha256": "425cecccb4f450b360e6d6ae3a8e40fd6a90f4f7f8d8ee7d26697b1899b3b198",
       "sizeBytes": 6260807,
       "url": "https://app.miao-claw.com/dl/Miaoclaw-android-0.5.2.apk",
@@ -325,8 +332,8 @@
     "schema": "miaoclaw.update-manifest/v1",
     "algorithm": "Ed25519",
     "keyId": "21f6555f00fe464ad19341807d341de9fece2505beff9e8503f350fc2cda1d61",
-    "sequence": 1797308254359,
-    "version": "4.4.3-2",
-    "value": "DhsBVC+IbYI9bu/YMbGKgHxJWwqFCR1JQrJor9CWCjSVe5BYDfPZCxe7gkxCoCW1ZAJkcD+2lXZcciCIMUhQCw=="
+    "sequence": 1797145249068,
+    "version": "4.4.3-1",
+    "value": "216FDsGtZfYVT51z8/6+r1A4740hSmcLLXcveRpnc7FMF4VxOBZdQvforH25jEr6SpKL4LyDEQTkv7uxSbuECQ=="
   }
 }
