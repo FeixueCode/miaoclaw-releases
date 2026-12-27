@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "miaoclaw",
-  "publishedAt": "2026-12-27T07:09:22.479Z",
+  "publishedAt": "2026-12-27T14:33:22.943Z",
   "resources": [
     {
       "id": "ocr",
@@ -302,19 +302,26 @@
     }
   ],
   "latest": {
-    "version": "4.5.2",
-    "displayVersion": "4.5.2",
-    "notes": "# 妙爪 4.5.2\n\n- 修复了部分电脑从应用内更新或手动覆盖安装时，在备份加密资料这一步中断的问题。遇到受限目录，安装向导会先说明原因，再请你授权清点文件名。取消后仍可使用旧版。\n- 如果备份时文件被占用、资料有变化或磁盘空间不足，安装向导会说明该如何处理。\n\n本次更新包含新版 PDF 组件。请在妙爪里检查更新或从官网下载完整安装包，保存工作后在原 Windows 账户中覆盖安装，无需卸载。安装结束后重启妙爪即可。原账户、会话和数据保留。手机端关闭后重新打开即可，Android 无需重装。",
+    "version": "4.5.3",
+    "displayVersion": "4.5.3",
+    "notes": "# 妙爪 4.5.3\n\n- 切回妙爪时，早期按天保存的对话记录不会再被误报为读取失败。原文件保持不变。如果有记录确实读不出来，可以在会话列表里重试。\n- 定时任务列表无法读取时，电脑端仍可核对历史副本。如果文件反复读取失败且没有副本，只有在确认已删除全部任务后，才可选择“保留原文件并使用空列表”。旧任务不会自动恢复或运行。\n\n已完整安装 4.5.2 且环境兼容的电脑可轻量更新，下载后重启妙爪即可。较早版本或不兼容的电脑请使用完整安装包，在原 Windows 账户中覆盖安装，无需卸载。原账户、会话和数据保留。手机端关闭后重新打开即可，Android 无需重装。",
     "minSupported": "2.0.0",
     "full": {
-      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.5.2/Miaoclaw-Setup-4.5.2.exe",
-      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.5.2/Miaoclaw-Setup-4.5.2.exe",
-      "sha256": "4f3989918affb5393b3e3547459935e20785981012edfe0d336ebd8ac3dd5de7",
-      "sizeBytes": 591663077
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.5.3/Miaoclaw-Setup-4.5.3.exe",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.5.3/Miaoclaw-Setup-4.5.3.exe",
+      "sha256": "410bd549495d2956700756764c5570d82a1a44ecd7aad6de13eab46c4541a951",
+      "sizeBytes": 591601569
+    },
+    "hot": {
+      "baseline": "4.5.2",
+      "url": "https://miaoclaw-1449106480.cos.ap-shanghai.myqcloud.com/v4.5.3/miaoclaw-hot-4.5.3.zip",
+      "mirror": "https://github.com/FeixueCode/miaoclaw-releases/releases/download/v4.5.3/miaoclaw-hot-4.5.3.zip",
+      "sha256": "9469485d76c8040d36f0d0336b78c270d913efc4a4361a350c00c7222cf9fcd9",
+      "sizeBytes": 158808900
     },
     "android": {
       "shellVersion": "0.5.2",
-      "feVersion": "4.5.2",
+      "feVersion": "4.5.3",
       "sha256": "425cecccb4f450b360e6d6ae3a8e40fd6a90f4f7f8d8ee7d26697b1899b3b198",
       "sizeBytes": 6260807,
       "url": "https://app.miao-claw.com/dl/Miaoclaw-android-0.5.2.apk",
@@ -325,8 +332,8 @@
     "schema": "miaoclaw.update-manifest/v1",
     "algorithm": "Ed25519",
     "keyId": "21f6555f00fe464ad19341807d341de9fece2505beff9e8503f350fc2cda1d61",
-    "sequence": 1798355362479,
-    "version": "4.5.2",
-    "value": "zhQrgm1qFwGIlTtodUaYB428hD9C5/i2jfSemiOCI391CeHlPu7m/zJv6KQcO26p53WNOQVePIH468oUpOVKDg=="
+    "sequence": 1798382002943,
+    "version": "4.5.3",
+    "value": "s1sa3WjRFs3gmLsbeVWKfGzbgWfC8pr3e2KG0H/aH1mNwSe04zENcc9oODd1nW6TejknsjPGIgl4+kJXHJa0BQ=="
   }
 }
